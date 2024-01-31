@@ -1,13 +1,20 @@
 Welcome to the Adidiv_coding_challenge wiki!
 
 Home screen
-![nyc_app_home](https://github.com/Evansb2250/Adidiv_coding_challenge/assets/16946792/58ce7edb-c984-466d-b8ff-4459150c52ba)
+
+![home](https://github.com/Evansb2250/Adidiv_coding_challenge/assets/16946792/c214e535-c1a4-4a21-bbcb-aef5c1d4bb24)
 
 Loading status
-![loading_indicator](https://github.com/Evansb2250/Adidiv_coding_challenge/assets/16946792/5d6b3697-4579-4447-8c62-62bee3bd0251)
+
+![image](https://github.com/Evansb2250/Adidiv_coding_challenge/assets/16946792/4906083d-7e15-4e08-9c99-c0dccfbf25e5)
+
 
 When school details are found
-![school_detai](https://github.com/Evansb2250/Adidiv_coding_challenge/assets/16946792/d562260b-8386-4551-931d-a9d30587fa8a)
+
+![school_detail](https://github.com/Evansb2250/Adidiv_coding_challenge/assets/16946792/fbe4c197-b236-47ff-a602-4036001f5838)
+
 
 when school details aren't found
-![screenshot-1706739448049](https://github.com/Evansb2250/Adidiv_coding_challenge/assets/16946792/5147e167-1835-43eb-9618-22e955d52d7e)
+
+![image](https://github.com/Evansb2250/Adidiv_coding_challenge/assets/16946792/797db634-0b3d-41be-be9b-39eee3c7e984)
+
